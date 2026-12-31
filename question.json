@@ -1,0 +1,134 @@
+[
+  {
+    "category": "Python",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": [
+      "func",
+      "define",
+      "def",
+      "function"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Python",
+    "question": "Which data type is immutable in Python?",
+    "options": [
+      "List",
+      "Dictionary",
+      "Set",
+      "Tuple"
+    ],
+    "answer": 3
+  },
+  {
+    "category": "Python",
+    "question": "Which module is used to work with JSON in Python?",
+    "options": [
+      "jsonlib",
+      "pickle",
+      "json",
+      "csv"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Python",
+    "question": "What is the output of 10 // 3?",
+    "options": [
+      "3.33",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Python",
+    "question": "Which symbol starts a single-line comment in Python?",
+    "options": [
+      "//",
+      "#",
+      "--",
+      "/*"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Python",
+    "question": "Which method adds an item to the end of a list?",
+    "options": [
+      "add()",
+      "insert()",
+      "append()",
+      "push()"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "General Knowledge",
+    "question": "What is the capital of India?",
+    "options": [
+      "Mumbai",
+      "Delhi",
+      "Chennai",
+      "Kolkata"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "General Knowledge",
+    "question": "Which is the largest planet in our solar system?",
+    "options": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Mars"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "General Knowledge",
+    "question": "What is the national animal of India?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Elephant",
+      "Leopard"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "General Knowledge",
+    "question": "How many days are there in a leap year?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "General Knowledge",
+    "question": "What is the chemical symbol for water?",
+    "options": [
+      "O2",
+      "H2O",
+      "CO2",
+      "HO"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "General Knowledge",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "answer": 3
+  }
+]
